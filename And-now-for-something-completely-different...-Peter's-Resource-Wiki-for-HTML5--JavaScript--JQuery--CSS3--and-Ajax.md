@@ -6,6 +6,11 @@ In this project I will be studying and using the following scripting languages a
 
 ######My Sites
 
+* **Sites I Play With**
+[HTML petercockram.com] (http://petercockram.com/)<br>
+[HTML maxzzygone.com] (http://mazzygone.com/)<br>
+[HTML Father] http://www.petercockram.com/Father/<br>
+[HTML Peter's Tool Box for Admin and Scrips (http://www.petercockram.com/Network_Admin/)
 
 ###### HTML5    
 
