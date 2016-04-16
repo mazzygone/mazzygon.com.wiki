@@ -30,7 +30,9 @@ http://www.w3schools.com/html/html5_intro.asp<br/>
 
 * **CSS3 Links**<br>
 
-* **CSS3 Notes and Code**
+* **CSS3 Notes and Code**<br>
+
+*Notes:*<br>
 
 
 ##Ajax
@@ -40,5 +42,7 @@ http://www.w3schools.com/html/html5_intro.asp<br/>
 * **Ajax Links**<br>
 
 * **Ajax Notes and Code**<br>
+
+*Notes:*<br>
 
 
