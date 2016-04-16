@@ -11,5 +11,5 @@ In this project I will be studying and using the following scripting languages a
 * **HTML5 Links**<br/>
 https://html.spec.whatwg.org/multipage/<br/>
 http://www.w3schools.com/html/html5_intro.asp<br/>
-* **HTML5 Notes**<br>
+* **HTML5 Notes and Code**<br>
 *Notes:*
