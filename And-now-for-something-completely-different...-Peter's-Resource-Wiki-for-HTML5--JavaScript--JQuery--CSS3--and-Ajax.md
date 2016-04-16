@@ -7,7 +7,8 @@ In this project I will be studying and using the following scripting languages a
 ##HTML5    
 
 * **HTML5 Tools**<br>
-[HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp)
+[HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp)<br>
+[HTML HTML Color Mixer] (http://www.w3schools.com/colors/colors_mixer.asp)<br>
 
 * **HTML5 Links**<br/>
 https://html.spec.whatwg.org/multipage/<br/>
