@@ -4,7 +4,10 @@ This project is designed to increase all of my knowledge in the fields of web de
 
 In this project I will be studying and using the following scripting languages and tools:
 
-##HTML5    
+######My Sites
+
+
+###### HTML5    
 
 * **HTML5 Tools**<br>
 [HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp)<br>
@@ -16,7 +19,7 @@ In this project I will be studying and using the following scripting languages a
 * **HTML5 Notes and Code**<br>
 *Notes:*
 
-##JavaScript
+######JavaScript
 
 * **JavaScript**<br>
 
@@ -26,7 +29,7 @@ In this project I will be studying and using the following scripting languages a
 
 *Notes:*<br>
 
-##CSS3
+######CSS3
 
 * **CSS3**<br>
 
@@ -37,7 +40,7 @@ In this project I will be studying and using the following scripting languages a
 *Notes:*<br>
 
 
-##Ajax
+######Ajax
 
 * **Ajax**<br>
 
@@ -46,5 +49,4 @@ In this project I will be studying and using the following scripting languages a
 * **Ajax Notes and Code**<br>
 
 *Notes:*<br>
-
 
