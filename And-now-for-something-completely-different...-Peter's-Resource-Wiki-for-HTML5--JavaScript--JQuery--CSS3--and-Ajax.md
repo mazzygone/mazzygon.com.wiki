@@ -9,10 +9,10 @@ In this project I will be studying and using the following scripting languages a
 * **HTML5 Tools**<br>
 [HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp)<br>
 [HTML HTML Color Mixer] (http://www.w3schools.com/colors/colors_mixer.asp)<br>
+[HTML Whatwg] (https://html.spec.whatwg.org/multipage/)<br/>
+[HTML w3wschools] (http://www.w3schools.com/html/html5_intro.asp)<br/>
+* **HTML5 My Links**<br/>
 
-* **HTML5 Links**<br/>
-https://html.spec.whatwg.org/multipage/<br/>
-http://www.w3schools.com/html/html5_intro.asp<br/>
 * **HTML5 Notes and Code**<br>
 *Notes:*
 
