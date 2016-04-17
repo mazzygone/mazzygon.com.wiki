@@ -19,6 +19,8 @@ In this project I will be studying and using the following scripting languages a
 [HTML HTML Color Mixer] (http://www.w3schools.com/colors/colors_mixer.asp)<br>
 [HTML Whatwg] (https://html.spec.whatwg.org/multipage/)<br/>
 [HTML w3wschools] (http://www.w3schools.com/html/html5_intro.asp)<br/>
+[Online CSS Unminifier] (http://mrcoles.com/blog/css-unminify/)
+
 * **HTML5 My Links**<br/>
 
 * **HTML5 Notes and Code**<br>
@@ -55,3 +57,12 @@ In this project I will be studying and using the following scripting languages a
 
 *Notes:*<br>
 
+######Bootstrap
+
+* **Bootstrap**<br>
+
+* **Bootstrap Links**<br>
+
+* **Bootstrap Notes and Code**<br>
+
+*Notes:*<br>
